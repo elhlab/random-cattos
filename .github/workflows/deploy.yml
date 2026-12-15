@@ -3,6 +3,12 @@ name: Catto's Delivery Service
 on:
   push:
     branches: [main]
+    paths:
+      - src/**
+      - package.json
+      - package-lock.json
+      - cloudflare.config.ts
+      - .github/workflows/**
   workflow_dispatch:
 
 jobs:
