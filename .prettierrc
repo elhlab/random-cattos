@@ -1,0 +1,12 @@
+{
+  "tabWidth": 4,
+  "printWidth": 100,
+  "semi": false,
+  "trailingComma": "none",
+  "overrides": [
+    {
+      "files": ["*.json", "*.yml", "*.yaml", ".prettierrc"],
+      "options": { "tabWidth": 2 }
+    }
+  ]
+}
