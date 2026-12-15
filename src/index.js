@@ -1,22 +1,22 @@
-import statuses from "statuses";
+import statuses from "statuses"
 
 const extraStatusCodesMap = {
-  "214": "Transformation Applied",
-  "419": "Page Expired",
-  "420": "Method Failure",
-  "444": "No Response",
-  "450": "Blocked by Windows Parental Controls",
-  "495": "SSL Certificate Error",
-  "496": "SSL Certificate Required",
-  "497": "HTTP Request Sent to HTTPS Port",
-  "498": "Invalid Token",
-  "499": "Client Closed Request",
-  "521": "Web Server Is Down",
-  "522": "Connection Timed Out",
-  "523": "Origin Is Unreachable",
-  "525": "SSL Handshake Failed",
-  "530": "Site Is Frozen",
-  "599": "Network Connect Timeout Error"
+    214: "Transformation Applied",
+    419: "Page Expired",
+    420: "Method Failure",
+    444: "No Response",
+    450: "Blocked by Windows Parental Controls",
+    495: "SSL Certificate Error",
+    496: "SSL Certificate Required",
+    497: "HTTP Request Sent to HTTPS Port",
+    498: "Invalid Token",
+    499: "Client Closed Request",
+    521: "Web Server Is Down",
+    522: "Connection Timed Out",
+    523: "Origin Is Unreachable",
+    525: "SSL Handshake Failed",
+    530: "Site Is Frozen",
+    599: "Network Connect Timeout Error"
 }
 
 const extraStatusCodes = Object.keys(extraStatusCodesMap).map((code) => Number(code))
@@ -83,7 +83,7 @@ function renderCatto(statusCode, statusMessage) {
         frame.style.setProperty("--ratio", `${crop.cw} / ${crop.ch}`)
 
         document.querySelector(".catto-content").classList.remove("evasive-catto")
-    });
+    })
 }
 
 const INITIAL_STATUS = process.env.INITIAL_HTTP_STATUS
