@@ -1,5 +1,4 @@
 import statuses from "statuses"
-import "./this-catto-does-not-exist.js"
 
 const extraStatusCodesMap = {
     214: "Transformation Applied",
