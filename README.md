@@ -2,7 +2,7 @@
 
 A very useless website which "generates" random HTTP status cats using [http.cat](https://http.cat/).
 
-<img src="docs/images/screenshot.jpg" width="500" alt="The website showing &quot;429, too many requests.&quot; above a photo of a crowd of cats looking up at the camera.">
+<img src="https://mew.elhlab.io/api/prod/v1/catto" width="100%" alt="A random HTTP status cat. If you can read this, catto saw you and chose not to come.">
 
 Requires Node 24 for the Cloudflare dependencies.
 
